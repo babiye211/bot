@@ -76,9 +76,9 @@ MENU = {
         },
     },
     "fruitpunch": {
-        "title": "🍹 ፍሩት ፓንች / Fruit Punch",
+        "title": "🍇 ፍሩት ፓንች / Fruit Punch",
         "items": {
-            "fruit_punch": ("🍹 ፍሩት ፓንች / Fruit Punch", 250),
+            "fruit_punch": ("🍉 ፍሩት ፓንች / Fruit Punch", 250),
         },
     },
 }
