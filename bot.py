@@ -9,7 +9,7 @@ from telegram.ext import (
     MessageHandler, ContextTypes, filters,
 )
 
-TOKEN = "9224925057:AAGwN_b6hiF4E1vRHYDPyI54ZZV3dOXCJDg"
+TOKEN ="9224925057:AAEwHWkSs_F5tv_9esMycfUDPrtUPd34aqw"
 OWNER_ID = int(os.environ.get("OWNER_ID", "6585015828"))
 
 PAYMENT_INFO = (
@@ -69,10 +69,16 @@ MENU = {
     "mojito": {
         "title": "🍹 ሞጂቶ / Cold Drink Mojito",
         "items": {
-            "m_straw": ("🍓 እንጆሪ ሞጂቶ / Strawberry Mojito", 250),
-            "m_water": ("🍉 ሀብሀብ ሞጂቶ / Watermelon Mojito", 250),
-            "m_pine": ("🍍 አናናስ ሞጂቶ / Pineapple Mojito", 250),
-            "m_lemon": ("🍋 ክላሲክ ሎሚ ሞጂቶ / Classic Lemon Mojito", 250),
+            "m_straw": ("🍓 እንጆሪ ሞጂቶ / Strawberry Mojito", 300),
+            "m_water": ("🍉 ሀብሀብ ሞጂቶ / Watermelon Mojito", 300),
+            "m_pine": ("🍍 አናናስ ሞጂቶ / Pineapple Mojito", 300),
+            "m_lemon": ("🍋 ክላሲክ ሎሚ ሞጂቶ / Classic Lemon Mojito", 300),
+        },
+    },
+    "fruitpunch": {
+        "title": "🍹 ፍሩት ፓንች / Fruit Punch",
+        "items": {
+            "fruit_punch": ("🍹 ፍሩት ፓንች / Fruit Punch", 250),
         },
     },
 }
