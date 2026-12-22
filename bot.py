@@ -10,7 +10,7 @@ from telegram.ext import (
 )
 
 TOKEN ="9224925057:AAEwHWkSs_F5tv_9esMycfUDPrtUPd34aqw"
-OWNER_ID = int(os.environ.get("OWNER_ID", "6585015828"))
+OWNER_ID = int(os.environ.get("OWNER_ID", "684049232"))
 
 PAYMENT_INFO = (
     "📱 Telebirr / ቴሌብር: 0911988885 (Yeabisra Beyene)\n"
