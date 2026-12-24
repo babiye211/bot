@@ -9,7 +9,7 @@ from telegram.ext import (
     MessageHandler, ContextTypes, filters,
 )
 
-TOKEN = "9224925057:AAEwHWkSs_F5tv_9esMycfUDPrtUPd34aqw"
+TOKEN = "9160245066:AAETdOvnEls-ib2kNWqgwC41UD4eoHkNZjw"
 OWNER_ID = int(os.environ.get("OWNER_ID", "684049232"))
 
 PAYMENT_INFO = (
